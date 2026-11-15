@@ -4,7 +4,9 @@
 
 <h1 align="center">Sparkle car wash marketplace</h1>
 
-[![CI](https://github.com/4Raisan/Sprinkle/actions/workflows/check.yml/badge.svg?branch=main)](https://github.com/4Raisan/Sprinkle/actions/workflows/check.yml)
+<p align="center">
+  <a href="https://github.com/4Raisan/Sprinkle/actions/workflows/check.yml"><img src="https://github.com/4Raisan/Sprinkle/actions/workflows/check.yml/badge.svg?branch=main" alt="Check Sparkle MVP"></a>
+</p>
 
 <p align="center">
   Browse washers, book a time, and manage services.<br />
